@@ -1,0 +1,27 @@
+{
+  "name": "テアゲカウント｜挙手・発言のカウント",
+  "short_name": "テアゲカウント",
+  "description": "座席表の生徒をタップして、挙手・発言・指名を数えます。まだ発言していない子がひと目で分かり、授業ごと・期間ごとの回数やかたより（上位の人に集中していないか）をグラフで確認。CSVにも。",
+  "id": "/teage-count/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
